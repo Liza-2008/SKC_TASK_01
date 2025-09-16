@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Svarna Jewels</title>
+
+  <!-- Google Fonts for luxury look -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="homepage.css">
+</head>
+<body>
+  <!-- Navbar -->
+ <header>
+  <div class="logo">Svarna Jewels</div>
+  <nav>
+    <ul class="nav-links">
+      <li><a href="#home"><b>Home</b></a></li>
+      <li><a href="#collection"><b>Collection</b></a></li>
+      <li><a href="#offers"><b>Offers</b></a></li>
+      <li><a href="#contact"><b>Contact</b></a></li>
+      <li><a href="#cart" id="cart-btn"><b>Cart</b></a></li>
+    </ul>
+  </nav>
+  <!-- Hamburger icon -->
+<div class="hamburger">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+</header>
+
+  <!-- Hero Section -->
+    <section id="home" class="hero">
+    <h1>Elegance That Lasts Forever</h1>
+    <p>Discover our exclusive jewelry crafted for every occasion.</p>
+  </section>
+
+  <!-- Product Section -->
+  <section id="collection" class="products">
+    <h2>Our Collection</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="assets/necklace.jpg" alt="Necklace">
+        <h3>Diamond Necklace</h3>
+        <p>₹55,000</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="assets/ring.jpg" alt="Ring">
+        <h3>Gold Ring</h3>
+        <p>₹15,000</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="assets/earings.jpg" alt="Earrings">
+        <h3>Elegant Earrings</h3>
+        <p>₹10,500</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+      <div class="product">
+  <img src="assets/diamond bangle.jpg" alt="Diamond Bangle">
+  <h3>Diamond Bangle</h3>
+  <p>₹25,000</p>
+  <button class="add-to-cart">Add to Cart</button>
+</div>
+<div class="product">
+  <img src="assets/emerald.jpg" alt="Emerald Pendant">
+  <h3>Emerald Pendant</h3>
+  <p>₹18,500</p>
+  <button class="add-to-cart">Add to Cart</button>
+</div>
+
+<div class="product">
+  <img src="assets/gold bracelet.jpg" alt="Gold Bracelet">
+  <h3>Gold Bracelet</h3>
+  <p>₹12,000</p>
+  <button class="add-to-cart">Add to Cart</button>
+</div>
+
+<div class="product">
+  <img src="assets/ruby ring.jpg" alt="Ruby Ring">
+  <h3>Ruby Ring</h3>
+  <p>₹22,000</p>
+  <button class="add-to-cart">Add to Cart</button>
+</div>
+
+<div class="product">
+  <img src="assets/pearl necklace.jpg" alt="Pearl Necklace">
+  <h3>Pearl Necklace</h3>
+  <p>₹30,000</p>
+  <button class="add-to-cart">Add to Cart</button>
+</div>
+  </section>
+
+  <!-- Offers Section -->
+<section id="offers" class="offers">
+  <h2>Exclusive Offers</h2>
+  <p>Discover our limited-time deals on luxury jewelry.</p>
+
+  <div class="offers-grid">
+    <div class="offer-card">
+      <img src="assets/ring.jpg" alt="Ring Offer">
+      <h3>Golden Ring</h3>
+      <p>20% Off – Limited Time</p>
+    </div>
+
+    <div class="offer-card">
+      <img src="assets/necklace.jpg" alt="Necklace Offer">
+      <h3>Diamond Necklace</h3>
+      <p>Save $200 Today</p>
+    </div>
+
+    <div class="offer-card">
+      <img src="assets/earings.jpg" alt="Earrings Offer">
+      <h3>Elegant Earrings</h3>
+      <p>Buy 1 Get 1 Free</p>
+    </div>
+  </div>
+</section>
+
+  <!-- Cart Popup -->
+   <section id="cart">
+  <div id="cart-popup" class="cart-popup">
+    <h2>Your Cart</h2>
+    <div id="cart-items"></div>
+    <button id="close-cart">Close</button>
+    <button id="place-order">Place Order</button>
+  </div>
+  </section>
+
+  <!-- Notification -->
+<div id="contact-notification" class="contact-notification hidden">
+  Message Sent Successfully!
+</div>
+<div id="cart-notification" class="cart-notification" style="display:none">
+</div>
+
+
+  <!-- JS -->
+  <script src="homepage.js"></script>
+
+  <!-- Contact Section -->
+<section id="contact" class="contact">
+  <h2>Contact Us</h2>
+  <p>We’d love to hear from you. Reach us at:</p>
+  <p><b>Email:</b> support@svarnajewels.com</p>
+  <p><b>Phone:</b> +91 98765 43210</p>
+  <form id="contact-form">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+</body>
+</html>
